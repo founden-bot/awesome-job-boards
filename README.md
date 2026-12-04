@@ -612,6 +612,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [USDevJobs](https://usdevjobs.com/) - Real-time job aggregator for software, AI/ML, and data engineer roles at US startups.
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
 - [RemoteWorkUSA](https://www.remoteworkusa.com/) - Remote jobs for US residents, with location and category filters for easy search.
+- [TradesJobs.Now](https://tradesjobs.now/) - Skilled trades jobs across the US (electrician, HVAC, plumbing, welding, maintenance, lineman, and diesel mechanic), read directly from employers' own career pages, with posted hourly pay, BLS state wages, licensing guides, and free trade exam practice tests.
 
 ### Australia
 
